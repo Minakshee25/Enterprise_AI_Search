@@ -1,7 +1,12 @@
+from dotenv import load_dotenv
 from pydantic_settings import (
     BaseSettings,
     SettingsConfigDict,
 )
+
+# Export .env into os.environ so libraries that read env vars directly
+# (LangSmith: LANGSMITH_TRACING / LANGSMITH_API_KEY / LANGSMITH_PROJECT) see them.
+load_dotenv(".env")
 
 
 

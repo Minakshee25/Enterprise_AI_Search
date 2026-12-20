@@ -177,8 +177,10 @@ def main():
         print(dict(Counter(c['category'] for c in cases)))
         for c in cases: print(f"{c['id']} [{c['category']}] {c['query']}")
         return 0
-    if args.trace and not os.getenv('LANGSMITH_API_KEY'):
-        parser.error('--trace requires LANGSMITH_API_KEY in the environment.')
+    # app.config loads backend/.env later (inside run), so also accept a key set there.
+    from dotenv import dotenv_values
+    if args.trace and not (os.getenv('LANGSMITH_API_KEY') or dotenv_values('.env').get('LANGSMITH_API_KEY')):
+        parser.error('--trace requires LANGSMITH_API_KEY in the environment or backend/.env.')
     print(f'Running {len(cases)} cases. LangSmith tracing: {args.trace}. Live web calls: disabled.',flush=True)
     results,model=asyncio.run(run(cases,args))
     summary=save_report(results,model,args)
