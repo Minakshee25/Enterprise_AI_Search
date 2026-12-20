@@ -1,68 +1,56 @@
 from langchain_core.messages import HumanMessage
-from langchain_ollama import ChatOllama
 from app.models.llm import get_llm
-from app.config import settings
-
-# router_llm = ChatOllama(
-#     model="qwen2.5:3b",
-#     base_url=settings.ollama_base_url
-# )
 
 router_llm = get_llm()
 
+VALID_ROUTES = {"knowledge", "web", "fallback"}
+
+# FR-06: questions naming the company must never go to external web search
+INTERNAL_MARKERS = ("northstar", "our policy", "my policy")
 
 
 def supervisor(state):
     query = state["normalized_query"]
 
-    prompt = f"""
-Classify the following enterprise assistant query.
+    prompt = f"""You route questions for an internal assistant at Northstar, a motor insurance company.
 
-Allowed routes:
-- knowledge
-- jira
-- web
-- fallback
+Pick exactly one route:
+- knowledge: anything about Northstar itself: our policies, cover, excess, claims, procedures, products, prices or contact details. Use this even if you are not sure the answer is documented.
+- web: only when the user explicitly asks for latest, current or public external information (news, government regulations, economic figures). When unsure between knowledge and web, choose knowledge.
+- fallback: anything else, including creative writing (poems, stories, jokes), chit-chat, or tasks unrelated to insurance work.
 
-Use:
-knowledge = internal insurance policy or enterprise knowledge question
-jira = question about Jira tickets/issues/status
-web = question requiring current public information
-fallback = anything else
+If the question mentions Northstar, "our" or "my" policy, always choose knowledge, even for prices, premiums, discounts or percentages.
 
-Return only one route name.
+Examples:
+Query: Am I covered if my car is damaged in a flood?
+Route: knowledge
+Query: Which email address should brokers use for renewals?
+Route: knowledge
+Query: How much extra does Northstar charge for courtesy car cover?
+Route: knowledge
+Query: What did the Bank of England announce this week?
+Route: web
+Query: Write a limerick about my cat.
+Route: fallback
+Query: Recommend a good film for tonight.
+Route: fallback
 
-Query:
-{query}
-"""
+Answer with one word: knowledge, web or fallback.
 
-    response = router_llm.invoke(
-        [
-            HumanMessage(
-                content=prompt
-            )
-        ]
-    )
+Query: {query}
+Route:"""
 
-    raw_route = (
-        response.content
-        .strip()
-        .lower()
-    )
+    response = router_llm.invoke([HumanMessage(content=prompt)])
 
-    route = "fallback"
+    raw_route = response.content.strip().lower()
 
-    if "knowledge" in raw_route:
+    # Exact match on the first word, not "is 'knowledge' anywhere in the text"
+    first_word = raw_route.split()[0].strip(".:,'\"") if raw_route else ""
+    route = first_word if first_word in VALID_ROUTES else "fallback"
+
+    # Code guard: override the model if it sends an internal question to the web
+    if route == "web" and any(m in query.lower() for m in INTERNAL_MARKERS):
         route = "knowledge"
-
-    elif "jira" in raw_route:
-        route = "jira"
-
-    elif "web" in raw_route:
-        route = "web"
-
-    elif "fallback" in raw_route:
-        route = "fallback"
 
     print(
         f"[supervisor] "
@@ -71,6 +59,4 @@ Query:
         f"route={route!r}"
     )
 
-    return {
-        "route": route
-    }
+    return {"route": route}

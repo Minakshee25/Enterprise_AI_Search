@@ -1,5 +1,11 @@
 from langchain_core.messages import HumanMessage
+import re
 
+
+def normalise_simple(text: str) -> str:
+    text = text.lower()
+    text = re.sub(r"[^\w\s]", " ", text)  # punctuation becomes a space
+    return " ".join(text.split())          # collapse repeated spaces
 
 SIMPLE_MESSAGES = {
     "hi",
@@ -11,6 +17,9 @@ SIMPLE_MESSAGES = {
     "good afternoon",
     "good evening",
     "bye",
+    "hi how are you",
+    "hey there",
+    "hello there",
 
     # Danish / Norwegian / Swedish basics
     "hej",
@@ -38,7 +47,7 @@ def understand_query(state):
         .strip()
     )
 
-    normalized = query.lower()
+    normalized = normalise_simple(query)
 
     if normalized in SIMPLE_MESSAGES:
         return {

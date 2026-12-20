@@ -1,12 +1,8 @@
 from langchain_core.messages import AIMessage
-
+from app.graph.nodes.query_understanding import normalise_simple
 
 def simple_response(state):
-    query = (
-        state["original_query"]
-        .strip()
-        .lower()
-    )
+    query = normalise_simple(state["original_query"])
 
     responses = {
         "hi": "Hi! How can I help?",
