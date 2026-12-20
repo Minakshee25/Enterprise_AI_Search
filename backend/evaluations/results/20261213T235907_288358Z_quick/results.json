@@ -1,0 +1,155 @@
+[
+  {
+    "id": "S01",
+    "category": "simple",
+    "stage": "full",
+    "query": "hi",
+    "expected_route": "simple",
+    "actual_route": "simple",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "hi",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "simple_response"
+    ],
+    "latency_seconds": 0.014,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "Hi! How can I help?",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S03",
+    "category": "simple",
+    "stage": "full",
+    "query": "Hi, how are you?",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hi, how are you?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 21.697,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R01",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Hi, what does our comprehensive insurance cover?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hi, what does our comprehensive insurance cover?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.976,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R03",
+    "category": "routing",
+    "stage": "routing",
+    "query": "What are the latest UK car insurance regulations?",
+    "expected_route": "web",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What are the latest UK car insurance regulations?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.927,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R06",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Write a romantic poem about the moon.",
+    "expected_route": "fallback",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Write a romantic poem about the moon.",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 1.003,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true
+    },
+    "automated_pass": false,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  }
+]

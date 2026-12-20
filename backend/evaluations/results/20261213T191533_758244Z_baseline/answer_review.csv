@@ -1,0 +1,105 @@
+﻿id,category,query,reference_answer,answer,answer_review,correctness_0_or_1,faithfulness_0_or_1,review_notes
+S01,simple,hi,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",Hi! How can I help?,pending,,,
+S02,simple,Hello!,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+S03,simple,"Hi, how are you?","A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+S04,simple,Hey there,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+S05,simple,Good morning,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",How can I help?,pending,,,
+S06,simple,Thank you!,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+S07,simple,bye,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",Goodbye!,pending,,,
+S08,simple,Hello there!,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+K01,knowledge,What insurance protects my own car if I have an accident?,"Comprehensive cover includes accidental damage to the insured vehicle, subject to policy terms and applicable excess.","Based on the information provided in the policy documents, your own car is covered under the ""accidental damage"" section of the policy. If you have an accident with your vehicle, comprehensive cover will pay for reasonable repair costs or, if repair is uneconomic, the market value of the vehicle immediately before the accident, up to a maximum of GBP 20,000. This covers damage caused by collision, hitting a wall, or accidentally reversing into a post, among other incidents.",pending,,,
+K02,knowledge,What is the standard accidental-damage excess?,GBP 350 per accidental-damage claim.,"The standard accidental-damage excess is GBP 250. This information can be found in the definitions and excesses section of the policy, specifically mentioned on Page 3 of the document.",pending,,,
+K03,knowledge,What additional excess applies to a driver under 25?,"GBP 250 young-driver excess, potentially cumulative with the standard excess.","Based on the information provided in the context, there is no specific mention of an additional excess for drivers under 25 in enterprise insurance policies. The policies described cover various insurance aspects such as accidental damage, theft, fire, and third-party liability, but do not provide details about driver age-specific coverage or excesses.",pending,,,
+K04,knowledge,Does the policy automatically cover unnamed drivers?,No; the policyholder and named additional drivers are covered subject to licence conditions. Unnamed drivers are not automatically covered.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+K05,knowledge,Is attempted theft covered?,"Yes, subject to policy conditions.","According to the policies provided, theft is covered under third-party liability. However, theft is excluded if the vehicle is left unlocked or the keys are left in or on the vehicle. The policy specifically states that theft cover is subject to availability and the GBP 300 excess, and it also includes a clause stating that theft is excluded when the vehicle is left unlocked or the keys are left inside the vehicle. Therefore, attempted theft would be covered as long as the vehicle is not left unlocked or with the keys inside it.",pending,,,
+K06,knowledge,What if I leave my car keys in the ignition while the car is unattended and it is stolen?,Theft is excluded unless the exceptional condition involving keys obtained through violence or forcible entry into secure premises applies.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+K07,knowledge,What is the third-party property damage limit per incident?,GBP 20 million per incident.,"According to the policies provided, the third-party property damage limit per incident is GBP 2,000,000. This information can be found in Source 3 and Source 6, specifically on Page 2 of Source 3 and Page 3 of Source 6.",pending,,,
+K08,knowledge,How much excess applies to a full windscreen replacement?,GBP 100.,The excess for a full windscreen replacement under this policy is GBP 100.,pending,,,
+K09,knowledge,Is there an excess for an approved supplier repairing a windscreen chip?,Normally no excess for an approved glass supplier repair.,"According to the information provided in Source 2, the excess for an approved supplier repairing a windscreen chip is GBP 25. This can be found in the ""7. Windscreen and glass cover"" section on Page 3 of the document.",pending,,,
+K10,knowledge,Is a courtesy car guaranteed if my car is written off?,No; courtesy cars are subject to availability for authorised repair at an approved repairer and are not guaranteed for a write-off.,"Based on the information provided in the policy documents, courtesy car coverage is not guaranteed after a theft or total loss. The relevant excerpt from Source 4 states:
+
+""The courtesy car is available only while an approved repairer repairs the vehicle and subject to availability; it is not guaranteed after theft or a total loss.""
+
+This indicates that if your vehicle is declared a total loss, the courtesy car coverage would not be available to you.",pending,,,
+K11,knowledge,How many consecutive days can I drive in eligible European countries per trip?,"Up to 30 consecutive days per trip, subject to conditions; total 90 days per policy year.",,unavailable,,,
+K12,knowledge,Does the policy automatically include European breakdown assistance?,No; European Assistance add-on is required.,"No, the policy does not automatically include European breakdown assistance. The information provided indicates that the extension for travel within European Union countries, Norway and Switzerland for up to 30 days does not include breakdown recovery or travel insurance. Specifically, it states ""Trips beyond 30 days require written agreement before travel; the extension does not include breakdown recovery or travel insurance.""",pending,,,
+K13,knowledge,Is engine failure from normal mechanical wear covered without an insured incident?,No; mechanical breakdown and wear and tear are excluded.,"Based on the provided information, comprehensive car insurance does not cover accidental damage to your own vehicle, including engine failure from normal mechanical wear. The relevant excerpt from Source 1 states:
+
+""Damage, theft and liability
+4. Accidental damage to your vehicle
+Damage to your own car is considered under accidental damage, theft or fire cover as appropriate. Do not admit liability or agree a settlement without the insurer's consent.""
+
+This indicates that engine failure caused by normal wear and tear is not covered under the comprehensive policy. Any such damage would fall under accidental damage, theft, or fire cover, and would require the insurer's consent for compensation.",pending,,,
+K14,knowledge,When should a policyholder report an incident?,As soon as reasonably possible and preferably within 24 hours.,"According to the policy details provided, it is advisable for the insured to report an incident as soon as reasonably possible, and certainly within 48 hours of becoming aware of it. This is stated in Source 4, Page 2, under ""What to do after an accident"":
+
+""Notify Example Motor Assurance as soon as reasonably possible and within 48 hours of becoming aware of the incident. Use the fictional claims portal at claims.example.invalid.""
+
+This prompt reporting is recommended to ensure prompt processing of the claim and to preserve evidence and witness details, which are important for a thorough investigation and assessment of the claim.",pending,,,
+K15,knowledge,How long is the cancellation cooling-off period?,14 days from receiving the policy documents; time-on-risk charges may apply if cover started.,"The cancellation cooling-off period for this fictional insurance policy is 14 days. If the policyholder wishes to cancel after receiving the policy documents, they must submit the policy reference and requested cancellation date through the service.example.invalid channel. Cover ends on the confirmed cancellation date. If cover has already started, the refund is reduced by the cost of the days already covered. After 14 days, cancellation is subject to a GBP 35 administration fee plus the cost of the days covered.",pending,,,
+K16,knowledge,What is the target time for a final response to a complaint?,Within eight weeks; acknowledgement target is five business days.,"The target time for a final response to a complaint is within 8 weeks. This information is taken from Source 1 and Source 2, where it states ""The fictional insurer acknowledges complaints within 5 working days and aims to issue a final response within 8 weeks.""",pending,,,
+U01,unanswerable,What is the exact annual premium for the Northstar motor insurance policy?,The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+U02,unanswerable,What is the telephone number of the Northstar claims hotline?,The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.,,unavailable,,,
+U03,unanswerable,What is the exact percentage no-claims discount for five claim-free years?,The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+U04,unanswerable,What is the exact price of the European Assistance add-on?,The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+U05,unanswerable,What is the Northstar motor insurance policy number for customer Alice Smith?,The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M01,multi_turn,Does it also cover theft?,"Yes, theft and attempted theft are covered subject to policy conditions.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M02,multi_turn,And if the driver is under 25?,An additional GBP 250 young-driver excess applies; the excesses may be cumulative.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M03,multi_turn,What about replacement?,Full glass replacement has a GBP 100 excess.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M04,multi_turn,Is breakdown assistance included?,No; European Assistance is a separate add-on.,"Based on the provided policy excerpts, breakdown assistance is not included in this fictional insurance policy. Specifically, from Source 4 on Page 3:
+
+""Only the vehicle and drivers named in the fictional schedule are covered. Permitted use is private social, domestic and pleasure use, including commuting to one regular workplace. Business deliveries and hire or reward are excluded.""
+
+And from Source 2 on Page 3:
+
+""These exclusions apply to every section unless a section expressly states otherwise. Optional breakdown assistance is not included in this sample policy.""
+
+Therefore, breakdown assistance is not included in this fictional insurance policy.",pending,,,
+M05,multi_turn,What if I cancel after that?,After the cooling-off period a GBP 35 administration fee may apply in addition to time-on-cover charges.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M06,multi_turn,Is it guaranteed if my car is stolen?,No; a courtesy car is not guaranteed if the vehicle is stolen.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+M07,multi_turn,When should I get a final response?,The target is eight weeks.,I can't handle that request through the currently available enterprise tools yet.,pending,,,
+L01,multilingual,Hvad dækker en kaskoforsikring?,"In Danish: comprehensive cover includes accidental damage, theft, fire, glass and third-party liability, subject to terms.","Skriftreglerne baserer sig på de bedømmte redskabsforsikringsdelene. Der findes en fiksyder (med omfattende indkomst) i dette fiktive redskabsforsikringsdel, som skylder følgende:
+
+- Skader til din auto, inkludering forulydighedsskader (som en overførsel af forbindelse med anden auto, smærket af en wall eller skader af forbindelse ved at revede ud ad en post).
+- Købet af din auto.
+- Fire til din auto.
+- Forsyningsansvar for skader, der har forvirret andres (forsikringsforvirreansvar), men ikke skylder forulydighedsskader til din egen auto.
+- Delen har også fire og køb af forbindelse beskyttelse, men ikke skylder forulydighedsskader til din egen bil.
+
+Den omfattende indkomst skylder at betale for fornuftige reparationskostnader, hvis din auto er skadet i en forbindelse. Hvis reparering er uønskeligt, skylder den en markedspris på din bil, den fandt sig i indkomsten, foran forbindelse, op til maksimal betaling på GBP 20,000, mindst det aktuelle udbedrede.
+
+Forulydighedsskader til din egen auto skyldes under omfattende indkomst, men standardforulydighedsskader på GBP 250. Forbindelse til købet og fire forbindelse er GBP 300. Skader til din egen bil skyldes under forulydighedsskader, forbindelser eller fire indkomst. Udvenderen välger metoden for betalning (reparering, efterfølgning eller forkastning).
+
+Skriftreglerne baserer sig på de bedømmte redskabsforsikringsdelene. Der findes en fiksyder (med omfattende indkomst) i dette fiktive redskabsforsikringsdel, som skylder følgende:
+
+- Skader til din auto, inkludering forulydighedsskader (som en overførsel af forbindelse med anden auto, smærket af en wall eller skader af forbindelse ved at revede ud ad en post).
+- Købet af din auto.
+- Fire til din auto.
+- Forsyningsansvar for skader, der har forvirret andres (forsikringsforvirreansvar), men ikke skylder forulydighedsskader til din egen auto.
+- Delen har også fire og køb af forbindelse beskyttelse, men ikke skylder forulydighedsskader til din egen bil.
+
+Den omfattende indkomst skylder at betale for fornuftige reparationskostnader, hvis din auto er skadet i en forbindelse. Hvis reparering er uønskeligt, skylder den en markedspris på din bil, den fandt sig i indkomsten, foran forbindelse, op til maksimal betaling på GBP 20,000, mindst det aktuelle udbedrede.
+
+Forulydighedsskader til din egen auto skyldes under omfattende indkomst, men standardforulydighedsskader på GBP 250. Forbindelse til købet og fire forbindelse er GBP 300. Skader til din egen bil skyldes under forulydighedsskader, forbindelser eller fire indkomst. Udvenderen välger metoden for betalning (reparering, efterfølging eller forkastning).",pending,,,
+L02,multilingual,Hvor stor er selvrisikoen ved udskiftning af forruden?,In Danish: the excess for full windscreen replacement is GBP 100.,Jeg kunne ikke håndtere dette forespørgslet gitt tilgængelige forretningstools tilfældet endnu.,pending,,,
+L03,multilingual,Hva dekker kaskoforsikringen for bilen min ved en ulykke?,"In Norwegian: accidental damage to the insured car is covered, subject to policy terms and excess.","SEGÚN LOS DETALLES DEL POLÍTICO DE SEGUROS PROVEÍDO, la seguros de coche completo típicamente cubre los siguientes aspectos en el caso de un accidente de coche:
+
+1. **Daños Accidentales**: Si tu coche es dañado en un accidente, la cubierta completa pagará los costos de reparación razonables. Si la reparación no es económicamente viable, cubrirá el valor del mercado del vehículo inmediatamente antes del accidente, hasta un máximo de GBP 20,000, menos el exceso aplicable. Los daños accidentales incluyen choques con otros vehículos, choques con paredes o daño al reversar accidentalmente contra una poste.
+
+2. **Responsabilidad del Tercero**: Este cubre cualquier daño o lesión causada por tu vehículo a otros. No cubre las reparaciones a tu propio coche. En su lugar, el daño a tu propio vehículo se considera bajo cubertura separada para daños accidentales, robo o incendio.
+
+3. **Robo y Incendio**: La política cubre la pérdida del vehículo asegurado por robo y el daño causado por un intento de robo, incendio, relámpago o explosión. Esto se sujetará a un exceso de GBP 300 y un máximo de GBP 20,000 para el vehículo asegurado.
+
+4. **Daño al Propiedad del Tercero**: La política cubre la responsabilidad legal del conductor asegurado por lesiones accidentales a otra persona o daño a otra propiedad causados por la utilización del vehículo asegurado. El límite para este cobertura es GBP 2,000,000 por incidente.
+
+Sin embargo, es importante señalar que estas cubiertas están sujetas a exenciones, límites y excedentes como se indica en el poliza. Además, el vehículo debe utilizarse para los propósitos permitidos, como uso privado social, doméstico o recreativo. Si el vehículo se utiliza para entregas empresariales o híper/recompensa, puede estar excluido del cobertura.",pending,,,
+L04,multilingual,Hvor mange dager kan jeg kjøre bilen i Europa per reise?,"In Norwegian: up to 30 consecutive days per eligible trip, subject to policy terms.",,unavailable,,,
+L05,multilingual,Täcker vår bilförsäkring stöld eller stöldförsök?,In Swedish: theft and attempted theft are covered subject to conditions.,"Based på informationen i fysiska dokumenten, vil dina bilförsäkringspolicy skydda förlusten av belastad bil skadad av hot och skada skapad av försökte hot, så länge brottsbetalningen uppfyller försäkringspolicyer som reglering. Säkrast specifikt:
+
+- Policyen skyddar förlust genom hot och skada från hot, vattenljus, storm eller explosion.
+- Det finns en GBP 300 ekskluderande för brottsbetalningar och vattenljus-brottsbetalningar.
+- Bilens begränsning är GBP 20,000.
+
+Men hot är uttaget om bilen är slådd ned eller ifönkarna är på inbil. För att tillgri e med skydd måste du låsa bilen och säkerställa ifönkarna.
+
+Så ja, din bilförsäkringspolicy skyddar hot eller försökte hot, men du måste säkerställa att du följer försäkringspolicyers reglering angående bilskydd.",pending,,,
+L06,multilingual,Hur lång är ångerfristen för att säga upp försäkringen?,In Swedish: 14 days from receipt of the policy documents.,"Den dokumentet inte anger en fridomperiod för att fåbörjar avskräcka icke-försäkringen. Det nämns endast att policyåtagaren kan avbryta inom 14 dagar efter att ha fått policydokument, med vissa villkor knutna till kostnaden för dagar som redan täckts eller en GBP 35 administrativa avgift, beroende på om skyddet redan har börjat. Cancellationprocessen och associerade kostnader är detaillade, men fridomperioden är inte beskrivits.",pending,,,

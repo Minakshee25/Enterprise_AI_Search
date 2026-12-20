@@ -14,7 +14,6 @@ embeddings = OllamaEmbeddings(
     base_url=settings.embedding_base_url,
 )
 
-
 def ensure_collection(
     dimension: int,
 ):

@@ -1,0 +1,41 @@
+{
+  "model": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "embedding_model": "nomic-embed-text"
+  },
+  "label": "smoke",
+  "dataset": "foundation_v1.jsonl",
+  "case_count": 2,
+  "automated_pass_count": 1,
+  "checks": {
+    "execution": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "route": {
+      "passed": 1,
+      "total": 2,
+      "rate": 0.5
+    },
+    "language": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "response_completed": {
+      "passed": 1,
+      "total": 1,
+      "rate": 1.0
+    }
+  },
+  "answer_review_pending": 1,
+  "limitations": [
+    "Evidence hit@5 is page-level, not chunk-level recall.",
+    "Keyword proxies do not measure semantic correctness.",
+    "Seeded history isolates follow-up understanding; it is not a persistence test.",
+    "Live web tools are blocked; web routing only is tested.",
+    "Cache state is not controlled; latency is diagnostic, not an SLA benchmark."
+  ]
+}

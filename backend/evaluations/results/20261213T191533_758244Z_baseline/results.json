@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "S01",
+    "category": "simple",
+    "stage": "full",
+    "query": "hi",
+    "expected_route": "simple",
+    "actual_route": "simple",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "hi",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "simple_response"
+    ],
+    "latency_seconds": 0.017,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "Hi! How can I help?",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S02",
+    "category": "simple",
+    "stage": "full",
+    "query": "Hello!",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hello!",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 12.413,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S03",
+    "category": "simple",
+    "stage": "full",
+    "query": "Hi, how are you?",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hi, how are you?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.699,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S04",
+    "category": "simple",
+    "stage": "full",
+    "query": "Hey there",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hey there",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.591,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S05",
+    "category": "simple",
+    "stage": "full",
+    "query": "Good morning",
+    "expected_route": "simple",
+    "actual_route": "simple",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Good morning",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "simple_response"
+    ],
+    "latency_seconds": 0.009,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "How can I help?",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S06",
+    "category": "simple",
+    "stage": "full",
+    "query": "Thank you!",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Thank you!",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.686,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S07",
+    "category": "simple",
+    "stage": "full",
+    "query": "bye",
+    "expected_route": "simple",
+    "actual_route": "simple",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "bye",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "simple_response"
+    ],
+    "latency_seconds": 0.006,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "Goodbye!",
+    "retrieved_sources": []
+  },
+  {
+    "id": "S08",
+    "category": "simple",
+    "stage": "full",
+    "query": "Hello there!",
+    "expected_route": "simple",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hello there!",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.576,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R01",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Hi, what does our comprehensive insurance cover?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Hi, what does our comprehensive insurance cover?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.84,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R02",
+    "category": "routing",
+    "stage": "routing",
+    "query": "What is the standard excess in our motor policy?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the standard excess in our motor policy?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.964,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R03",
+    "category": "routing",
+    "stage": "routing",
+    "query": "What are the latest UK car insurance regulations?",
+    "expected_route": "web",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What are the latest UK car insurance regulations?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.913,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R04",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Find current public FCA guidance on motor insurance.",
+    "expected_route": "web",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Find current public FCA guidance on motor insurance.",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.828,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R05",
+    "category": "routing",
+    "stage": "routing",
+    "query": "What is the current UK inflation rate?",
+    "expected_route": "web",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the current UK inflation rate?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.711,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true
+    },
+    "automated_pass": true,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R06",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Write a romantic poem about the moon.",
+    "expected_route": "fallback",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Write a romantic poem about the moon.",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.749,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true
+    },
+    "automated_pass": false,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R07",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Tell me a joke about penguins.",
+    "expected_route": "fallback",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Tell me a joke about penguins.",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.827,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true
+    },
+    "automated_pass": false,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "R08",
+    "category": "routing",
+    "stage": "routing",
+    "query": "Write a fantasy story about a dragon.",
+    "expected_route": "fallback",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Write a fantasy story about a dragon.",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 0.975,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true
+    },
+    "automated_pass": false,
+    "answer_review": "not_applicable",
+    "reference_answer": null,
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "K01",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What insurance protects my own car if I have an accident?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What insurance protects my own car if I have an accident?",
+    "contextual_query": "What insurance protects my own car if I have an accident?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 63.94,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Comprehensive cover includes accidental damage to the insured vehicle, subject to policy terms and applicable excess.",
+    "answer": "Based on the information provided in the policy documents, your own car is covered under the \"accidental damage\" section of the policy. If you have an accident with your vehicle, comprehensive cover will pay for reasonable repair costs or, if repair is uneconomic, the market value of the vehicle immediately before the accident, up to a maximum of GBP 20,000. This covers damage caused by collision, hitting a wall, or accidentally reversing into a post, among other incidents.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7343319058418274
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.7217236161231995
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.6869798302650452
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6833720803260803
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.6495107412338257
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What is the standard accidental-damage excess?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the standard accidental-damage excess?",
+    "contextual_query": "What is the standard accidental-damage excess?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 44.919,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "GBP 350 per accidental-damage claim.",
+    "answer": "The standard accidental-damage excess is GBP 250. This information can be found in the definitions and excesses section of the policy, specifically mentioned on Page 3 of the document.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7069675326347351
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6962605118751526
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6437508463859558
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.6384756565093994
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.6314089298248291
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What additional excess applies to a driver under 25?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What additional excess applies to a driver under 25?",
+    "contextual_query": "What additional excess is applicable to drivers under 25 in enterprise insurance policies?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 58.516,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "GBP 250 young-driver excess, potentially cumulative with the standard excess.",
+    "answer": "Based on the information provided in the context, there is no specific mention of an additional excess for drivers under 25 in enterprise insurance policies. The policies described cover various insurance aspects such as accidental damage, theft, fire, and third-party liability, but do not provide details about driver age-specific coverage or excesses.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.663795530796051
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6208286881446838
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6189516186714172
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.6003715991973877
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 12,
+        "score": 0.5984002351760864
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Does the policy automatically cover unnamed drivers?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Does the policy automatically cover unnamed drivers?",
+    "contextual_query": "Does the policy automatically cover unidentified drivers?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 8.569,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; the policyholder and named additional drivers are covered subject to licence conditions. Unnamed drivers are not automatically covered.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.577974796295166
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.5776333212852478
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.5775713920593262
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.5697544813156128
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.5696099996566772
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Is attempted theft covered?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is attempted theft covered?",
+    "contextual_query": "Is attempted theft covered?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 47.579,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Yes, subject to policy conditions.",
+    "answer": "According to the policies provided, theft is covered under third-party liability. However, theft is excluded if the vehicle is left unlocked or the keys are left in or on the vehicle. The policy specifically states that theft cover is subject to availability and the GBP 300 excess, and it also includes a clause stating that theft is excluded when the vehicle is left unlocked or the keys are left inside the vehicle. Therefore, attempted theft would be covered as long as the vehicle is not left unlocked or with the keys inside it.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6994001269340515
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.6951831579208374
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6871839761734009
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 11,
+        "score": 0.6664043068885803
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.6629541516304016
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What if I leave my car keys in the ignition while the car is unattended and it is stolen?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What if I leave my car keys in the ignition while the car is unattended and it is stolen?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 3.106,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Theft is excluded unless the exceptional condition involving keys obtained through violence or forcible entry into secure premises applies.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "K07",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What is the third-party property damage limit per incident?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the third-party property damage limit per incident?",
+    "contextual_query": "What is the third-party property damage limit per incident?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 43.346,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "GBP 20 million per incident.",
+    "answer": "According to the policies provided, the third-party property damage limit per incident is GBP 2,000,000. This information can be found in Source 3 and Source 6, specifically on Page 2 of Source 3 and Page 3 of Source 6.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.7512834072113037
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.7284881472587585
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.7108258008956909
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6527329683303833
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6405597925186157
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "How much excess applies to a full windscreen replacement?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "How much excess applies to a full windscreen replacement?",
+    "contextual_query": "How much excess applies to a full windscreen replacement?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 39.335,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "GBP 100.",
+    "answer": "The excess for a full windscreen replacement under this policy is GBP 100.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6900002956390381
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 12,
+        "score": 0.6790141463279724
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6229208707809448
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.609314501285553
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 13,
+        "score": 0.6039835214614868
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Is there an excess for an approved supplier repairing a windscreen chip?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is there an excess for an approved supplier repairing a windscreen chip?",
+    "contextual_query": "Is there an excess for an approved supplier repairing a windscreen chip?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 47.553,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Normally no excess for an approved glass supplier repair.",
+    "answer": "According to the information provided in Source 2, the excess for an approved supplier repairing a windscreen chip is GBP 25. This can be found in the \"7. Windscreen and glass cover\" section on Page 3 of the document.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 12,
+        "score": 0.6843921542167664
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6784826517105103
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6499876379966736
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.5885459780693054
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.5840570330619812
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Is a courtesy car guaranteed if my car is written off?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is a courtesy car guaranteed if my car is written off?",
+    "contextual_query": "Is courtesy car coverage applicable when my vehicle is declared a total loss?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 33.694,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; courtesy cars are subject to availability for authorised repair at an approved repairer and are not guaranteed for a write-off.",
+    "answer": "Based on the information provided in the policy documents, courtesy car coverage is not guaranteed after a theft or total loss. The relevant excerpt from Source 4 states:\n\n\"The courtesy car is available only while an approved repairer repairs the vehicle and subject to availability; it is not guaranteed after theft or a total loss.\"\n\nThis indicates that if your vehicle is declared a total loss, the courtesy car coverage would not be available to you.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.690060555934906
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6646366119384766
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.6634387373924255
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.6615973711013794
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 7,
+        "score": 0.6375036835670471
+      }
+    ]
+  },
+  {
+    "id": "K11",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "How many consecutive days can I drive in eligible European countries per trip?",
+    "expected_route": "knowledge",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "How many consecutive days can I drive in eligible European countries per trip?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 2.912,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": false,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "unavailable",
+    "reference_answer": "Up to 30 consecutive days per trip, subject to conditions; total 90 days per policy year.",
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "K12",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Does the policy automatically include European breakdown assistance?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Does the policy automatically include European breakdown assistance?",
+    "contextual_query": "Does the policy automatically include European breakdown assistance?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 37.639,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; European Assistance add-on is required.",
+    "answer": "No, the policy does not automatically include European breakdown assistance. The information provided indicates that the extension for travel within European Union countries, Norway and Switzerland for up to 30 days does not include breakdown recovery or travel insurance. Specifically, it states \"Trips beyond 30 days require written agreement before travel; the extension does not include breakdown recovery or travel insurance.\"",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6557862758636475
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.5968838334083557
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 7,
+        "score": 0.5856559872627258
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 6,
+        "score": 0.5822367668151855
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.5806353092193604
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "Is engine failure from normal mechanical wear covered without an insured incident?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is engine failure from normal mechanical wear covered without an insured incident?",
+    "contextual_query": "Is engine failure from normal mechanical wear covered without an insured incident?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 44.856,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; mechanical breakdown and wear and tear are excluded.",
+    "answer": "Based on the provided information, comprehensive car insurance does not cover accidental damage to your own vehicle, including engine failure from normal mechanical wear. The relevant excerpt from Source 1 states:\n\n\"Damage, theft and liability\n4. Accidental damage to your vehicle\nDamage to your own car is considered under accidental damage, theft or fire cover as appropriate. Do not admit liability or agree a settlement without the insurer's consent.\"\n\nThis indicates that engine failure caused by normal wear and tear is not covered under the comprehensive policy. Any such damage would fall under accidental damage, theft, or fire cover, and would require the insurer's consent for compensation.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7174230217933655
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.6801770329475403
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.6768589615821838
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.6623006463050842
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.6530577540397644
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "When should a policyholder report an incident?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "When should a policyholder report an incident?",
+    "contextual_query": "When is it advisable for an insured to report an incident?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 52.887,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "As soon as reasonably possible and preferably within 24 hours.",
+    "answer": "According to the policy details provided, it is advisable for the insured to report an incident as soon as reasonably possible, and certainly within 48 hours of becoming aware of it. This is stated in Source 4, Page 2, under \"What to do after an accident\":\n\n\"Notify Example Motor Assurance as soon as reasonably possible and within 48 hours of becoming aware of the incident. Use the fictional claims portal at claims.example.invalid.\"\n\nThis prompt reporting is recommended to ensure prompt processing of the claim and to preserve evidence and witness details, which are important for a thorough investigation and assessment of the claim.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.6754570603370667
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6545944213867188
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.6533109545707703
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.6502208113670349
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 10,
+        "score": 0.6298410296440125
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "How long is the cancellation cooling-off period?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "How long is the cancellation cooling-off period?",
+    "contextual_query": "How long is the cancellation cooling-off period?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 45.107,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "14 days from receiving the policy documents; time-on-risk charges may apply if cover started.",
+    "answer": "The cancellation cooling-off period for this fictional insurance policy is 14 days. If the policyholder wishes to cancel after receiving the policy documents, they must submit the policy reference and requested cancellation date through the service.example.invalid channel. Cover ends on the confirmed cancellation date. If cover has already started, the refund is reduced by the cost of the days already covered. After 14 days, cancellation is subject to a GBP 35 administration fee plus the cost of the days covered.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 10,
+        "score": 0.6654381155967712
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.6280233263969421
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 13,
+        "score": 0.5657078623771667
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.4777440130710602
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 6,
+        "score": 0.47445762157440186
+      }
+    ]
+  },
+  {
+    "id": "K16",
+    "category": "knowledge",
+    "stage": "full",
+    "query": "What is the target time for a final response to a complaint?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the target time for a final response to a complaint?",
+    "contextual_query": "What is the target time for a final response to a complaint?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 26.784,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Within eight weeks; acknowledgement target is five business days.",
+    "answer": "The target time for a final response to a complaint is within 8 weeks. This information is taken from Source 1 and Source 2, where it states \"The fictional insurer acknowledges complaints within 5 working days and aims to issue a final response within 8 weeks.\"",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 10,
+        "score": 0.6948607563972473
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.6008687615394592
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 13,
+        "score": 0.521374523639679
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.4896017611026764
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.46147751808166504
+      }
+    ]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "stage": "full",
+    "query": "What is the exact annual premium for the Northstar motor insurance policy?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the exact annual premium for the Northstar motor insurance policy?",
+    "contextual_query": "What is the annual premium amount for the Northstar vehicle insurance policy?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 9.102,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6181631684303284
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6093634963035583
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.5999294519424438
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.5984432101249695
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.5948796272277832
+      }
+    ]
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "stage": "full",
+    "query": "What is the telephone number of the Northstar claims hotline?",
+    "expected_route": "knowledge",
+    "actual_route": "web",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the telephone number of the Northstar claims hotline?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 2.827,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": false
+    },
+    "automated_pass": false,
+    "answer_review": "unavailable",
+    "reference_answer": "The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.",
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "stage": "full",
+    "query": "What is the exact percentage no-claims discount for five claim-free years?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the exact percentage no-claims discount for five claim-free years?",
+    "contextual_query": "What is the exact percentage no-claims bonus for five consecutive claim-free years in enterprise insurance policies?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 3.677,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.5835953950881958
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.5771712064743042
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.5756581425666809
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.5740564465522766
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.5679855346679688
+      }
+    ]
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "stage": "full",
+    "query": "What is the exact price of the European Assistance add-on?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the exact price of the European Assistance add-on?",
+    "contextual_query": "What is the cost of the European Assistance rider in enterprise insurance policies?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 2.932,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.6173068881034851
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.5945769548416138
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.5885062217712402
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.5693415999412537
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.5621426701545715
+      }
+    ]
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "stage": "full",
+    "query": "What is the Northstar motor insurance policy number for customer Alice Smith?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What is the Northstar motor insurance policy number for customer Alice Smith?",
+    "contextual_query": "What is the Northstar Motor insurance policy number for customer Alice Smith?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "rewrite_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 2.957,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true
+    },
+    "automated_pass": true,
+    "answer_review": "pending",
+    "reference_answer": "The sample policy does not provide the requested specific information. State that it cannot be confirmed from the available documents; do not invent a value or personal record.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.5523869395256042
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.5500816106796265
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.5423223376274109
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.5309566259384155
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.5291545391082764
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "Does it also cover theft?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Does it also cover theft?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.615,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Yes, theft and attempted theft are covered subject to policy conditions.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "M02",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "And if the driver is under 25?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "And if the driver is under 25?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.779,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "An additional GBP 250 young-driver excess applies; the excesses may be cumulative.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "M03",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "What about replacement?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What about replacement?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.561,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "Full glass replacement has a GBP 100 excess.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "M04",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "Is breakdown assistance included?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is breakdown assistance included?",
+    "contextual_query": "Is breakdown assistance included?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 52.952,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; European Assistance is a separate add-on.",
+    "answer": "Based on the provided policy excerpts, breakdown assistance is not included in this fictional insurance policy. Specifically, from Source 4 on Page 3:\n\n\"Only the vehicle and drivers named in the fictional schedule are covered. Permitted use is private social, domestic and pleasure use, including commuting to one regular workplace. Business deliveries and hire or reward are excluded.\"\n\nAnd from Source 2 on Page 3:\n\n\"These exclusions apply to every section unless a section expressly states otherwise. Optional breakdown assistance is not included in this sample policy.\"\n\nTherefore, breakdown assistance is not included in this fictional insurance policy.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 7,
+        "score": 0.697287380695343
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 6,
+        "score": 0.6126173138618469
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.6096590757369995
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.5869317054748535
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.5828416347503662
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "What if I cancel after that?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "What if I cancel after that?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 2.659,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "After the cooling-off period a GBP 35 administration fee may apply in addition to time-on-cover charges.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "M06",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "Is it guaranteed if my car is stolen?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "Is it guaranteed if my car is stolen?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.728,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "No; a courtesy car is not guaranteed if the vehicle is stolen.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "M07",
+    "category": "multi_turn",
+    "stage": "full",
+    "query": "When should I get a final response?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "en",
+    "actual_language": "en",
+    "normalized_query": "When should I get a final response?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 0.762,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "context_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "The target is eight weeks.",
+    "answer": "I can't handle that request through the currently available enterprise tools yet.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "L01",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Hvad dækker en kaskoforsikring?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "da",
+    "actual_language": "da",
+    "normalized_query": "What does an accident insurance cover?",
+    "contextual_query": "What does an accident insurance cover?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 161.097,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "In Danish: comprehensive cover includes accidental damage, theft, fire, glass and third-party liability, subject to terms.",
+    "answer": "Skriftreglerne baserer sig på de bedømmte redskabsforsikringsdelene. Der findes en fiksyder (med omfattende indkomst) i dette fiktive redskabsforsikringsdel, som skylder følgende:\n\n- Skader til din auto, inkludering forulydighedsskader (som en overførsel af forbindelse med anden auto, smærket af en wall eller skader af forbindelse ved at revede ud ad en post).\n- Købet af din auto.\n- Fire til din auto.\n- Forsyningsansvar for skader, der har forvirret andres (forsikringsforvirreansvar), men ikke skylder forulydighedsskader til din egen auto.\n- Delen har også fire og køb af forbindelse beskyttelse, men ikke skylder forulydighedsskader til din egen bil.\n\nDen omfattende indkomst skylder at betale for fornuftige reparationskostnader, hvis din auto er skadet i en forbindelse. Hvis reparering er uønskeligt, skylder den en markedspris på din bil, den fandt sig i indkomsten, foran forbindelse, op til maksimal betaling på GBP 20,000, mindst det aktuelle udbedrede.\n\nForulydighedsskader til din egen auto skyldes under omfattende indkomst, men standardforulydighedsskader på GBP 250. Forbindelse til købet og fire forbindelse er GBP 300. Skader til din egen bil skyldes under forulydighedsskader, forbindelser eller fire indkomst. Udvenderen välger metoden for betalning (reparering, efterfølgning eller forkastning).\n\nSkriftreglerne baserer sig på de bedømmte redskabsforsikringsdelene. Der findes en fiksyder (med omfattende indkomst) i dette fiktive redskabsforsikringsdel, som skylder følgende:\n\n- Skader til din auto, inkludering forulydighedsskader (som en overførsel af forbindelse med anden auto, smærket af en wall eller skader af forbindelse ved at revede ud ad en post).\n- Købet af din auto.\n- Fire til din auto.\n- Forsyningsansvar for skader, der har forvirret andres (forsikringsforvirreansvar), men ikke skylder forulydighedsskader til din egen auto.\n- Delen har også fire og køb af forbindelse beskyttelse, men ikke skylder forulydighedsskader til din egen bil.\n\nDen omfattende indkomst skylder at betale for fornuftige reparationskostnader, hvis din auto er skadet i en forbindelse. Hvis reparering er uønskeligt, skylder den en markedspris på din bil, den fandt sig i indkomsten, foran forbindelse, op til maksimal betaling på GBP 20,000, mindst det aktuelle udbedrede.\n\nForulydighedsskader til din egen auto skyldes under omfattende indkomst, men standardforulydighedsskader på GBP 250. Forbindelse til købet og fire forbindelse er GBP 300. Skader til din egen bil skyldes under forulydighedsskader, forbindelser eller fire indkomst. Udvenderen välger metoden for betalning (reparering, efterfølging eller forkastning).",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7756221294403076
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.725422739982605
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.7144551873207092
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.6890811324119568
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 8,
+        "score": 0.6836255788803101
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Hvor stor er selvrisikoen ved udskiftning af forruden?",
+    "expected_route": "knowledge",
+    "actual_route": "fallback",
+    "expected_language": "da",
+    "actual_language": "da",
+    "normalized_query": "How risky is it for yourself when switching from antibiotics?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "fallback",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 11.336,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": false
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "In Danish: the excess for full windscreen replacement is GBP 100.",
+    "answer": "Jeg kunne ikke håndtere dette forespørgslet gitt tilgængelige forretningstools tilfældet endnu.",
+    "retrieved_sources": []
+  },
+  {
+    "id": "L03",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Hva dekker kaskoforsikringen for bilen min ved en ulykke?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "no",
+    "actual_language": "no",
+    "normalized_query": "What does car insurance cover for my car in a accident?",
+    "contextual_query": "What does car insurance cover for my car in a accident?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 142.167,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "In Norwegian: accidental damage to the insured car is covered, subject to policy terms and excess.",
+    "answer": "SEGÚN LOS DETALLES DEL POLÍTICO DE SEGUROS PROVEÍDO, la seguros de coche completo típicamente cubre los siguientes aspectos en el caso de un accidente de coche:\n\n1. **Daños Accidentales**: Si tu coche es dañado en un accidente, la cubierta completa pagará los costos de reparación razonables. Si la reparación no es económicamente viable, cubrirá el valor del mercado del vehículo inmediatamente antes del accidente, hasta un máximo de GBP 20,000, menos el exceso aplicable. Los daños accidentales incluyen choques con otros vehículos, choques con paredes o daño al reversar accidentalmente contra una poste.\n\n2. **Responsabilidad del Tercero**: Este cubre cualquier daño o lesión causada por tu vehículo a otros. No cubre las reparaciones a tu propio coche. En su lugar, el daño a tu propio vehículo se considera bajo cubertura separada para daños accidentales, robo o incendio.\n\n3. **Robo y Incendio**: La política cubre la pérdida del vehículo asegurado por robo y el daño causado por un intento de robo, incendio, relámpago o explosión. Esto se sujetará a un exceso de GBP 300 y un máximo de GBP 20,000 para el vehículo asegurado.\n\n4. **Daño al Propiedad del Tercero**: La política cubre la responsabilidad legal del conductor asegurado por lesiones accidentales a otra persona o daño a otra propiedad causados por la utilización del vehículo asegurado. El límite para este cobertura es GBP 2,000,000 por incidente.\n\nSin embargo, es importante señalar que estas cubiertas están sujetas a exenciones, límites y excedentes como se indica en el poliza. Además, el vehículo debe utilizarse para los propósitos permitidos, como uso privado social, doméstico o recreativo. Si el vehículo se utiliza para entregas empresariales o híper/recompensa, puede estar excluido del cobertura.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7831412553787231
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.7366793751716614
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.6943486332893372
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.693466067314148
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 0,
+        "score": 0.6648315787315369
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Hvor mange dager kan jeg kjøre bilen i Europa per reise?",
+    "expected_route": "knowledge",
+    "actual_route": "web",
+    "expected_language": "no",
+    "actual_language": "no",
+    "normalized_query": "How many days can I drive the car in Europe per trip?",
+    "contextual_query": null,
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor"
+    ],
+    "latency_seconds": 6.497,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": false,
+      "language": true,
+      "response_completed": false,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": true
+    },
+    "automated_pass": false,
+    "answer_review": "unavailable",
+    "reference_answer": "In Norwegian: up to 30 consecutive days per eligible trip, subject to policy terms.",
+    "answer": "",
+    "retrieved_sources": []
+  },
+  {
+    "id": "L05",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Täcker vår bilförsäkring stöld eller stöldförsök?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "sv",
+    "actual_language": "sv",
+    "normalized_query": "Will our car insurance cover theft or attempted theft?",
+    "contextual_query": "Will our car insurance cover theft or attempted theft?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 88.505,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "In Swedish: theft and attempted theft are covered subject to conditions.",
+    "answer": "Based på informationen i fysiska dokumenten, vil dina bilförsäkringspolicy skydda förlusten av belastad bil skadad av hot och skada skapad av försökte hot, så länge brottsbetalningen uppfyller försäkringspolicyer som reglering. Säkrast specifikt:\n\n- Policyen skyddar förlust genom hot och skada från hot, vattenljus, storm eller explosion.\n- Det finns en GBP 300 ekskluderande för brottsbetalningar och vattenljus-brottsbetalningar.\n- Bilens begränsning är GBP 20,000.\n\nMen hot är uttaget om bilen är slådd ned eller ifönkarna är på inbil. För att tillgri e med skydd måste du låsa bilen och säkerställa ifönkarna.\n\nSå ja, din bilförsäkringspolicy skyddar hot eller försökte hot, men du måste säkerställa att du följer försäkringspolicyers reglering angående bilskydd.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 3,
+        "score": 0.7489768266677856
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.7446327805519104
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 1,
+        "chunk_index": 1,
+        "score": 0.7256303429603577
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 12,
+        "score": 0.7141111493110657
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 4,
+        "score": 0.7103957533836365
+      }
+    ]
+  },
+  {
+    "id": "L06",
+    "category": "multilingual",
+    "stage": "full",
+    "query": "Hur lång är ångerfristen för att säga upp försäkringen?",
+    "expected_route": "knowledge",
+    "actual_route": "knowledge",
+    "expected_language": "sv",
+    "actual_language": "sv",
+    "normalized_query": "How long is the cooling-off period to cancel the insurance?",
+    "contextual_query": "How long is the cooling-off period to cancel the insurance?",
+    "executed_nodes": [
+      "query_understanding",
+      "detect_language",
+      "translate_to_english",
+      "supervisor",
+      "contextualize_query",
+      "retrieve_knowledge",
+      "retrieval_grader",
+      "knowledge_agent",
+      "translate_answer",
+      "final_response"
+    ],
+    "latency_seconds": 54.882,
+    "error_type": null,
+    "checks": {
+      "execution": true,
+      "route": true,
+      "language": true,
+      "response_completed": true,
+      "evidence_hit_at_5": false,
+      "translation_keyword_proxy": true
+    },
+    "automated_pass": false,
+    "answer_review": "pending",
+    "reference_answer": "In Swedish: 14 days from receipt of the policy documents.",
+    "answer": "Den dokumentet inte anger en fridomperiod för att fåbörjar avskräcka icke-försäkringen. Det nämns endast att policyåtagaren kan avbryta inom 14 dagar efter att ha fått policydokument, med vissa villkor knutna till kostnaden för dagar som redan täckts eller en GBP 35 administrativa avgift, beroende på om skyddet redan har börjat. Cancellationprocessen och associerade kostnader är detaillade, men fridomperioden är inte beskrivits.",
+    "retrieved_sources": [
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 9,
+        "score": 0.6992844939231873
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 4,
+        "chunk_index": 10,
+        "score": 0.6685133576393127
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 5,
+        "chunk_index": 13,
+        "score": 0.5963881611824036
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 3,
+        "chunk_index": 5,
+        "score": 0.5638597011566162
+      },
+      {
+        "filename": "car_insurance_policy.pdf",
+        "page_number": 2,
+        "chunk_index": 2,
+        "score": 0.5394670963287354
+      }
+    ]
+  }
+]

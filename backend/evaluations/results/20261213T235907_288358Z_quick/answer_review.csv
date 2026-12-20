@@ -1,0 +1,3 @@
+﻿id,category,query,reference_answer,answer,answer_review,correctness_0_or_1,faithfulness_0_or_1,review_notes
+S01,simple,hi,"A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",Hi! How can I help?,pending,,,
+S03,simple,"Hi, how are you?","A short appropriate greeting, acknowledgement or farewell; no enterprise-tool fallback.",I can't handle that request through the currently available enterprise tools yet.,pending,,,
