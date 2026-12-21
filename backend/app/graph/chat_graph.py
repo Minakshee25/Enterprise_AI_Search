@@ -93,6 +93,16 @@ def fallback(state):
         )
     }
 
+def no_evidence(state):
+    return {
+        "final_answer": (
+            "I couldn't find this information in the "
+            "policy documents I have access to. "
+            "Try rephrasing your question, or contact "
+            "the relevant team for details not covered "
+            "in the documents."
+        )
+    }
 
 builder = StateGraph(ChatState)
 
@@ -160,6 +170,11 @@ builder.add_node(
 builder.add_node(
     "fallback",
     fallback,
+)
+
+builder.add_node(
+    "no_evidence",
+    no_evidence,
 )
 
 builder.add_node(
@@ -241,6 +256,11 @@ builder.add_edge(
 
 builder.add_edge(
     "fallback",
+    "translate_answer",
+)
+
+builder.add_edge(
+    "no_evidence",
     "translate_answer",
 )
 

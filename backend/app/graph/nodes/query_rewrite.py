@@ -70,4 +70,4 @@ def after_retrieval_grade(state):
     if retries < 1:
         return "rewrite_query"
 
-    return "fallback"
+    return "no_evidence"
