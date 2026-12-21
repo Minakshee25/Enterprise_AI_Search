@@ -8,6 +8,8 @@ VALID_ROUTES = {"knowledge", "web", "fallback"}
 # FR-06: questions naming the company must never go to external web search
 INTERNAL_MARKERS = ("northstar", "our policy", "my policy")
 
+# Web search is opt-in: only when the user asks for fresh or public information
+WEB_CUES = ("latest", "current", "today", "news", "this week", "recent", "public")
 
 def supervisor(state):
     query = state.get("contextual_query") or state["normalized_query"]
@@ -50,6 +52,9 @@ Route:"""
 
     # Code guard: override the model if it sends an internal question to the web
     if route == "web" and any(m in query.lower() for m in INTERNAL_MARKERS):
+        route = "knowledge"
+
+    if route == "web" and not any(c in query.lower() for c in WEB_CUES):
         route = "knowledge"
 
     print(
