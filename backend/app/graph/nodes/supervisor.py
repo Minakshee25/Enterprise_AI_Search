@@ -10,7 +10,7 @@ INTERNAL_MARKERS = ("northstar", "our policy", "my policy")
 
 
 def supervisor(state):
-    query = state["normalized_query"]
+    query = state.get("contextual_query") or state["normalized_query"]
 
     prompt = f"""You route questions for an internal assistant at Northstar, a motor insurance company.
 

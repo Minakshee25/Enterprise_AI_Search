@@ -73,7 +73,7 @@ def after_supervisor(state):
     )
 
     if route == "knowledge":
-        return "contextualize_query"
+        return "retrieve_knowledge"
 
     if route == "jira":
         return "jira_agent"
@@ -206,11 +206,15 @@ builder.add_edge(
 )
 
 
+# builder.add_edge(
+#     "translate_to_english",
+#     "supervisor",
+# )
+
 builder.add_edge(
     "translate_to_english",
-    "supervisor",
+    "contextualize_query",
 )
-
 
 builder.add_conditional_edges(
     "supervisor",
@@ -224,9 +228,14 @@ builder.add_edge(
 )
 
 
+# builder.add_edge(
+#     "contextualize_query",
+#     "retrieve_knowledge",
+# )
+
 builder.add_edge(
     "contextualize_query",
-    "retrieve_knowledge",
+    "supervisor",
 )
 
 

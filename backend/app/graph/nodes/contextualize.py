@@ -1,74 +1,37 @@
-from langchain_core.messages import (
-    HumanMessage,
-)
-from langchain_ollama import ChatOllama
+from langchain_core.messages import HumanMessage
 from app.models.llm import get_llm
-from app.config import settings
 
-
-# llm = ChatOllama(
-#     model="qwen2.5:3b",
-#     base_url=settings.ollama_base_url,
-# )
 llm = get_llm()
 
 
 def contextualize_query(state):
-    messages = state.get(
-        "messages",
-        [],
-    )
+    messages = state.get("messages", [])
+    query = state["normalized_query"]
 
-    query = state[
-        "normalized_query"
-    ]
+    # Earlier turns only: the last message is the current question
+    earlier = messages[:-1][-6:]
 
-    if len(messages) <= 1:
-        return {
-            "contextual_query": query
-        }
+    if not earlier:
+        return {"contextual_query": query}
 
-    history = []
+    lines = []
+    for m in earlier:
+        if not isinstance(m.content, str):
+            continue
+        role = "User" if isinstance(m, HumanMessage) else "Assistant"
+        lines.append(f"{role}: {m.content}")
+    history = "\n".join(lines)
 
-    for message in messages[-6:]:
-        content = getattr(
-            message,
-            "content",
-            "",
-        )
+    prompt = f"""Rewrite the user's latest question so it can be understood without the conversation.
+Replace words like "it", "that" or "they" with what they refer to, and add missing context from the conversation (the product, cover type or place being discussed).
+Do not answer the question. Do not add facts. Return only the rewritten question.
+If the question is already clear on its own, return it unchanged.
 
-        if isinstance(content, str):
-            history.append(content)
+Conversation:
+{history}
 
-    prompt = f"""
-        Rewrite the latest user query as a standalone
-        enterprise search query using relevant conversation
-        context.
+Latest question: {query}
+Rewritten question:"""
 
-        Rules:
-        - Preserve the user's meaning.
-        - Do not answer the question.
-        - Do not add facts.
-        - Return only the rewritten query.
-        - If the latest query is already standalone,
-        return it unchanged.
-
-        Conversation:
-        {chr(10).join(history)}
-
-        Latest query:
-        {query}
-        """
-
-    response = llm.invoke(
-        [
-            HumanMessage(
-                content=prompt
-            )
-        ]
-    )
-
-    return {
-        "contextual_query":
-            response.content.strip()
-    }
+    response = llm.invoke([HumanMessage(content=prompt)])
+    return {"contextual_query": response.content.strip()}
