@@ -1,4 +1,5 @@
 import os
+import re
 
 import httpx
 from fastmcp import FastMCP
@@ -11,35 +12,53 @@ JIRA_BASE_URL = os.environ["JIRA_BASE_URL"]
 JIRA_EMAIL = os.environ["JIRA_EMAIL"]
 JIRA_API_TOKEN = os.environ["JIRA_API_TOKEN"]
 
+PROJECT_KEY = re.compile(r"[A-Z][A-Z0-9_]{1,9}")
+ISSUE_KEY = re.compile(r"[A-Z][A-Z0-9_]{1,9}-\d+")
+MAX_RESULTS_CAP = 20
 
 def jira_auth():
-    return (
-        JIRA_EMAIL,
-        JIRA_API_TOKEN,
-    )
+    return (JIRA_EMAIL, JIRA_API_TOKEN)
+
+def _to_dict(issue: dict) -> dict:
+    f = issue.get("fields", {})
+
+    def name(field, attr="name"):
+        value = f.get(field)
+        return value.get(attr) if value else None
+
+    return {
+        "key": issue.get("key"),
+        "project": name("project", "key"),
+        "summary": f.get("summary"),
+        "status": name("status"),
+        "issue_type": name("issuetype"),
+        "priority": name("priority"),
+        "assignee": name("assignee", "displayName"),
+        "updated": f.get("updated"),
+        "description": f.get("description"),
+    }
 
 
 @mcp.tool()
-async def get_jira_issue(
-    issue_key: str,
-) -> dict:
+async def get_jira_issue(issue_key: str) -> dict:
+    """Fetch one Jira issue by key, e.g. IT-4."""
 
-    url = (
-        f"{JIRA_BASE_URL}"
-        f"/rest/api/3/issue/{issue_key}"
-    )
+    issue_key = issue_key.strip().upper()
+
+    if not ISSUE_KEY.fullmatch(issue_key):
+        raise ValueError(f"Invalid issue key: {issue_key!r}")
+
 
     async with httpx.AsyncClient() as client:
         response = await client.get(
-            url,
+            f"{JIRA_BASE_URL}/rest/api/3/issue/{issue_key}",
             auth=jira_auth(),
             headers={
-                "Accept":
-                    "application/json"
+                "Accept":"application/json"
             },
             params={
                 "fields":
-                    "summary,status,"
+                    "project,summary,status,"
                     "issuetype,priority,"
                     "assignee,reporter,"
                     "updated,description"
@@ -50,63 +69,8 @@ async def get_jira_issue(
 
         issue = response.json()
 
-    fields = issue.get(
-        "fields",
-        {},
-    )
-
-    return {
-        "key":
-            issue.get("key"),
-
-        "summary":
-            fields.get("summary"),
-
-        "status":
-            (
-                fields
-                .get("status", {})
-                .get("name")
-            ),
-
-        "issue_type":
-            (
-                fields
-                .get("issuetype", {})
-                .get("name")
-            ),
-
-        "priority":
-            (
-                fields
-                .get("priority", {})
-                .get("name")
-                if fields.get(
-                    "priority"
-                )
-                else None
-            ),
-
-        "assignee":
-            (
-                fields
-                .get("assignee", {})
-                .get("displayName")
-                if fields.get(
-                    "assignee"
-                )
-                else None
-            ),
-
-        "updated":
-            fields.get("updated"),
-
-        "description":
-            fields.get(
-                "description"
-            ),
-    }
-
+    return _to_dict(issue)
+    
 @mcp.tool()
 async def search_jira_issues(
     jql: str,
