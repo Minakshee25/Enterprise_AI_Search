@@ -1,5 +1,6 @@
 from pathlib import Path
-
+import os
+from fastmcp.client.transports import PythonStdioTransport
 from fastmcp import Client
 
 
@@ -11,6 +12,12 @@ JIRA_SERVER_PATH = (
     / "jira_server.py"
 )
 
+JIRA_ENV_VARS = ("JIRA_BASE_URL", "JIRA_EMAIL", "JIRA_API_TOKEN")
+
+def _jira_client() -> Client:
+    env = {k: os.environ[k] for k in JIRA_ENV_VARS if k in os.environ}
+    transport = PythonStdioTransport(str(JIRA_SERVER_PATH), env=env)
+    return Client(transport)
 
 class JiraMCPClient:
     async def get_issue(
@@ -18,9 +25,7 @@ class JiraMCPClient:
         issue_key: str,
     ) -> dict:
 
-        async with Client(
-            JIRA_SERVER_PATH
-        ) as client:
+        async with _jira_client() as client:
 
             result = await client.call_tool(
                 "get_jira_issue",
@@ -39,9 +44,7 @@ class JiraMCPClient:
         max_results: int = 10,
     ) -> dict:
 
-        async with Client(
-            JIRA_SERVER_PATH
-        ) as client:
+        async with _jira_client() as client:
 
             result = await client.call_tool(
                 "search_jira_issues",
