@@ -37,3 +37,5 @@ class ChatState(TypedDict, total=False):
     retrieval_quality: str
 
     retrieval_retry_count: int
+
+    user_groups: list[str]
