@@ -73,9 +73,26 @@ async def get_jira_issue(issue_key: str) -> dict:
     
 @mcp.tool()
 async def search_jira_issues(
-    jql: str,
+    projects: list[str],
+    text: str = "",
     max_results: int = 10,
 ) -> dict:
+
+    if not projects:
+        raise ValueError("At least one project is required")
+
+    for p in projects:
+        if not PROJECT_KEY.fullmatch(p):
+            raise ValueError(f"Invalid project key: {p!r}")
+
+    # check 2: search text keeps only letters, digits and spaces
+    text = " ".join(re.sub(r"[^\w\s]", " ", text).split())
+
+    # this code is to build JQL query
+    jql = f"project in ({','.join(projects)})"
+    if text:
+        jql += f' AND text ~ "{text}"'
+    jql += " ORDER BY updated DESC"
 
     url = (
         f"{JIRA_BASE_URL}"
@@ -95,7 +112,7 @@ async def search_jira_issues(
                     jql,
 
                 "maxResults":
-                    max_results,
+                    min(max_results, MAX_RESULTS_CAP),
 
                 "fields":
                     "summary,status,"
@@ -157,6 +174,7 @@ async def search_jira_issues(
         )
 
     return {
+        "jql": jql,
         "issues": issues
     }
 if __name__ == "__main__":

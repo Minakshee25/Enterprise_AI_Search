@@ -3,7 +3,6 @@ import os
 from fastmcp.client.transports import PythonStdioTransport
 from fastmcp import Client
 
-
 JIRA_SERVER_PATH = (
     Path(__file__)
     .resolve()
@@ -40,19 +39,15 @@ class JiraMCPClient:
 
     async def search_issues(
         self,
-        jql: str,
+        projects: list[str],
+        text: str = "",
         max_results: int = 10,
     ) -> dict:
 
         async with _jira_client() as client:
-
             result = await client.call_tool(
                 "search_jira_issues",
-                {
-                    "jql": jql,
-                    "max_results":
-                        max_results,
-                },
+                {"projects": projects,"text": text, "max_results": max_results},
             )
 
             return result.data
