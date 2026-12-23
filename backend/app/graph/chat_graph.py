@@ -58,6 +58,9 @@ from app.graph.nodes.query_rewrite import (
 from app.graph.agents.web_agent import (
     web_agent,
 )
+from app.graph.agents.jira_agent import (
+    jira_agent,
+)
 
 def after_query_understanding(state):
     if state.get("route") == "simple":
@@ -137,8 +140,18 @@ builder.add_node(
     web_agent,
 )
 
+builder.add_node(
+    "jira_agent",
+    jira_agent,
+)
+
 builder.add_edge(
     "web_agent",
+    "translate_answer",
+)
+
+builder.add_edge(
+    "jira_agent",
     "translate_answer",
 )
 
