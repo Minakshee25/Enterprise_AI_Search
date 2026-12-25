@@ -34,3 +34,5 @@ embedEtcd.yaml
 user.yaml
 *.log
 backend/evaluations/results/
+
+passwords.txt
