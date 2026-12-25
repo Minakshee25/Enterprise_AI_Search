@@ -4,7 +4,8 @@ from fastapi import APIRouter, Depends, HTTPException
 from fastapi.responses import StreamingResponse
 from langchain_core.messages import HumanMessage
 
-from app.auth.user import get_current_user
+from app.auth.user import get_current_user, get_user_roles
+
 from app.db.database import get_pool
 from app.graph.chat_graph import chatbot
 from app.schemas.chat import (
@@ -150,7 +151,9 @@ async def get_conversation_messages(
 async def stream_chat(
     request: ChatRequest,
     user_id: UUID = Depends(get_current_user),
+    user_roles: list[str] = Depends(get_user_roles),
 ):
+    # print(f"[chat] roles from login token: {user_roles}")
     db = get_pool()
 
     # -----------------------------------------------------
@@ -247,7 +250,8 @@ async def stream_chat(
                     HumanMessage(
                         content=request.message
                     )
-                ]
+                ],
+                "user_groups": user_roles,
             },
             config=config,
 

@@ -53,3 +53,9 @@ async def get_current_user(
     )
 
     return user_id
+
+def get_user_roles(
+    claims: dict = Depends(validate_access_token),
+) -> list[str]:
+    """App roles from the login token, e.g. ["dev-team-a"]. Empty list if the user has none."""
+    return claims.get("roles", [])
