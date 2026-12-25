@@ -1,16 +1,28 @@
+from typing import Literal
+from pydantic import BaseModel, ConfigDict
 from langchain_core.messages import HumanMessage
 from app.models.llm import get_llm
 import re
 
-router_llm = get_llm()
+class RouteDecision(BaseModel):
+    model_config = ConfigDict(extra="forbid")
 
-VALID_ROUTES = {"knowledge", "web", "jira", "fallback"}
+    route: Literal["knowledge", "web", "jira", "fallback"]
 
-# FR-06: questions naming the company must never go to external web search
+router_llm = get_llm().with_structured_output(
+    RouteDecision,
+    method="json_schema",
+    strict=True,
+    include_raw=True,
+)
+
+# FR-06: internal questions must never go to external web search
 INTERNAL_MARKERS = ("northstar", "our policy", "my policy")
 
-# Web search is opt-in: only when the user asks for fresh or public information
-WEB_CUES = ("latest", "current", "today", "news", "this week", "recent", "public")
+WEB_CUES = (
+    "latest", "current", "today", "news",
+    "this week", "recent", "public"
+)
 
 def supervisor(state):
     query = state.get("contextual_query") or state["normalized_query"]
@@ -46,23 +58,39 @@ Answer with one word: knowledge, web, jira or fallback.
 Query: {query}
 Route:"""
 
-    response = router_llm.invoke([HumanMessage(content=prompt)])
+    # Invoke the LLM with strict structured output
+    try:
+        response = router_llm.invoke(
+            [HumanMessage(content=prompt)]
+        )
 
-    raw_route = response.content.strip().lower()
+        parsed = response["parsed"]
+        raw_route = response["raw"].content
 
-    # Exact match on the first word, not "is 'knowledge' anywhere in the text"
-    first_word = raw_route.split()[0].strip(".:,'\"") if raw_route else ""
-    route = first_word if first_word in VALID_ROUTES else "fallback"
+        if response["parsing_error"] is not None or parsed is None:
+            route = "fallback"
+        else:
+            route = parsed.route
 
-    # A ticket number in the question always means Jira; no need to trust the model
+    except Exception as exc:
+        print(f"[supervisor] LLM error: {exc}")
+        route = "fallback"
+        raw_route = None
+
+    # Deterministic Jira override
     if re.search(r"\b[A-Za-z][A-Za-z0-9_]{1,9}-\d+\b", query):
         route = "jira"
 
-    # Code guard: override the model if it sends an internal question to the web
-    if route == "web" and any(m in query.lower() for m in INTERNAL_MARKERS):
+    # FR-06: prevent internal questions from reaching web search
+    if route == "web" and any(
+        m in query.lower() for m in INTERNAL_MARKERS
+    ):
         route = "knowledge"
 
-    if route == "web" and not any(c in query.lower() for c in WEB_CUES):
+    # Web search is opt-in
+    if route == "web" and not any(
+        c in query.lower() for c in WEB_CUES
+    ):
         route = "knowledge"
 
     print(
